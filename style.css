@@ -111,94 +111,96 @@
   overflow: hidden;
 }
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-    background: #090953;
-    color: #ffffff;
-    font-family: Inter, Arial, sans-serif;
+  background: #090953;
+  color: #ffffff;
+  font-family: Inter, Arial, sans-serif;
 }
 
 /* ===== ШАПКА ===== */
 .header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 20px 40px;
-    background: #1a1a2e;
+  display: flex;
+  align-items: center;
+  /*justify-content: space-between; //не прижимаем вправо */
+  padding: 20px 40px;
+  background: #1a1a2e;
 }
 
 .logo {
-    height: 80px;
-    width: auto;
+  height: 80px;
+  width: auto;
 }
 
 /* ===== НАВИГАЦИЯ ===== */
 .menu-nav {
-    display: flex;
-    gap: 40px;
-    align-items: center;
+  display: flex;
+  gap: 40px;
+  align-items: center;
 }
 
 .menu-wrapper {
-    position: relative; /* важно: чтобы dropdown позиционировался под своим заголовком */
+  position: relative; /* важно: чтобы dropdown позиционировался под своим заголовком */
 }
 
 .menu-header {
-    cursor: pointer;
-    user-select: none;
-    font-size: 20px;
-    color: #ffffff;
-    padding: 8px 0;
-    transition: color 0.2s ease;
+  cursor: pointer;
+  user-select: none;
+  font-size: 20px;
+  color: #ffffff;
+  padding: 8px 0;
+  transition: color 0.2s ease;
 }
 
 .menu-header:hover {
-    color: #FFD700; /* акцентный цвет, если нужен */
+  color: #ffd700; /* акцентный цвет, если нужен */
 }
 
 /* ===== ВЫПАДАЮЩИЙ СПИСОК ===== */
 .menu-dropdown {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    min-width: 220px;
-    padding: 16px 0;
-    z-index: 100;
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 220px;
+  padding: 16px 0;
+  z-index: 100;
 }
 
 /* Показываем при наведении на всю обёртку */
 .menu-wrapper.is-open .menu-dropdown {
-    display: block;
+  display: block;
 }
 
 /* Тёмный фон под списком */
 .menu-bg {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: #101028;
-    border: 1px solid #2a2a4a;
-    border-radius: 6px;
-    z-index: -1;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #101028;
+  border: 1px solid #2a2a4a;
+  border-radius: 6px;
+  z-index: -1;
 }
 
 /* Пункты меню */
 .menu-item {
-    padding: 10px 20px;
-    font-size: 16px;
-    color: #ffffff;
-    cursor: pointer;
-    transition: background 0.2s ease, color 0.2s ease;
+  padding: 10px 20px;
+  font-size: 16px;
+  color: #ffffff;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
 }
 
 .menu-item:hover {
-    background: #FFD700;
-    color: #090953;
+  background: #ffd700;
+  color: #090953;
 }
