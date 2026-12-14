@@ -1,39 +1,70 @@
-<html>
+<!DOCTYPE html>
+<html lang="ru">
 
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SKYLINE — Шапка</title>
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body class="bgcolor">
-  <!--div data-layer="Шапка сайта" class="c-1">
-    <div data-layer="Line 1" class="c-2"></div>
-    <div data-layer="Меню сайта" class="c-3">
-      <div data-layer="Инфо" data-state="Закрыто" class="c-4">
-        <div data-layer="Заголовок закрытого меню" class="c-5">Инфо</div>
+
+  <header class="header">
+    <img src="images/logo.svg" alt="SKYLINE CINEMA" class="logo">
+
+    <nav class="menu-nav">
+
+      <!-- Меню 1: Афиша -->
+      <div class="menu-wrapper">
+        <div class="menu-header">Афиша</div>
+        <div class="menu-dropdown">
+          <div class="menu-bg"></div>
+          <div class="menu-item">Вся афиша</div>
+          <div class="menu-item">Сейчас в кино</div>
+          <div class="menu-item">Новинки недели</div>
+          <div class="menu-item">Для детей</div>
+          <div class="menu-item">Линии Искусства</div>
+          <div class="menu-item">Спорт</div>
+        </div>
       </div>
-      <div data-layer="Сотрудничество" data-state="Закрыто" class="c-6">
-        <div data-layer="Заголовок закрытого меню" class="c-7">Сотрудничество</div>
+
+      <!-- Меню 2: Для гостей -->
+      <div class="menu-wrapper">
+        <div class="menu-header">Для гостей</div>
+        <div class="menu-dropdown">
+          <div class="menu-bg"></div>
+          <div class="menu-item">Правила посещения</div>
+          <div class="menu-item">Бронирование</div>
+          <div class="menu-item">Подарочные карты</div>
+        </div>
       </div>
-      <div data-layer="Для гостей" data-state="Закрыто" class="c-8">
-        <div data-layer="Заголовок закрытого меню" class="c-9">Для гостей</div>
+
+      <!-- Меню 3: Сотрудничество -->
+      <div class="menu-wrapper">
+        <div class="menu-header">Сотрудничество</div>
+        <div class="menu-dropdown">
+          <div class="menu-bg"></div>
+          <div class="menu-item">Реклама</div>
+          <div class="menu-item">Аренда зала</div>
+          <div class="menu-item">Партнёрам</div>
+        </div>
       </div>
-      <div data-layer="Афиша" data-state="Закрыто" class="c-10">
-        <div data-layer="Заголовок закрытого меню" class="c-11">Афиша</div>
+
+      <!-- Меню 4: Инфо -->
+      <div class="menu-wrapper">
+        <div class="menu-header">Инфо</div>
+        <div class="menu-dropdown">
+          <div class="menu-bg"></div>
+          <div class="menu-item">Контакты</div>
+          <div class="menu-item">О кинотеатре</div>
+        </div>
       </div>
-    </div-->
-    <div class="menu-wrapper">
-    <div class="menu-header">Афиша</div>
-    <div class="menu-dropdown">
-        <div class="menu-item">Вся афиша</div>
-        <div class="menu-item">Сейчас в кино</div>
-        <div class="menu-item">Новинки недели</div>
-        <div class="menu-bg"></div>
-    </div>
-<!--/div-->
-    <div data-layer="logo 1" class="c-12">
-      <img src="images/logo.svg" alt="SKYLINE CINEMA" class="logo">
-    </div>
-  </div>
+
+    </nav>
+  </header>
+
+  <script src="script.js"></script>
 </body>
 
 </html>
