@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SKYLINE — Кинотеатр</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body class="bgcolor">
+
+    <!-- Шапка -->
+    <div id="header-placeholder"></div>
+
+    <!-- Основной контент -->
+    <main>
+        <h1>Нет страницы: <span id="missing"></span></h1>
+        <script>
+            const path = decodeURIComponent(window.location.pathname.replace(/^\//, ''));
+            document.getElementById('missing').textContent = path || 'неизвестно';
+        </script>
+    </main>
+
+    <!-- Карусель спонсоров -->
+    <span class="partners-header">Наши партнеры</span>
+    <div class="fade-line"></div>
+    <div id="partners-placeholder"></div>
+    <div class="fade-line"></div>
+
+
+    <!-- нижнее меню -->
+    <BR>
+    <div id="bottommenu-placeholder"></div>
+
+
+    <div id="legalnotes-placeholder"></div>
+
+
+    <br>
+    <div id="payments-placeholder"></div>
+
+    <div class="fade-line-pale"></div>
+
+    <div id="footer-placeholder"></div>
+
+    <!--script src="script.js"></script-->
+
+
+
+
+
+</body>
+
+</html>
