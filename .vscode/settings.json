@@ -1,11 +1,5 @@
 {
     "python.terminal.activateEnvironment": false,
     "js/ts.experimental.useTsgo": false,
-    "liveServer.settings.middleware": [
-    {
-        "middleware": "redirect",
-        "url": "/*",
-        "redirect": "/404.html"
-    }
-]
+    "task.allowAutomaticTasks": "on"
 }
